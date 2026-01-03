@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="weather-app">
+    <h2>🌤 Weather Dashboard</h2>
+    <p id="dateTime"></p>
+
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <button onclick="getWeather()">Check Weather</button>
+    <button onclick="getLocationWeather()">📍 Use My Location</button>
+
+    <div class="weather-box" id="weatherBox">
+      <img id="weatherIcon" src="" alt="Weather Icon" style="width:80px; margin:10px auto; display:none;">
+      <h3 id="city"></h3>
+      <p id="temp"></p>
+      <p id="condition"></p>
+      <p id="humidity"></p>
+      <p id="wind"></p>
+      <p id="error"></p>
+    </div>
+
+    <div class="forecast" id="forecast"></div>
+  </div>
+  <footer class="wave-footer">
+  <!-- Wave SVG -->
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none">
+    <path d="M0,40 C120,80 240,0 360,20 480,40 600,80 720,60 840,40 960,0 1080,10 1200,20 1320,40 1440,30 L1440,0 L0,0 Z"></path>
+  </svg>
+
+  <div class="wave-content">
+    <h2 class="footer-title">Saiful<span>-dev</span></h2>
+    <p class="footer-desc">Open for freelance projects & collaborations</p>
+
+    <div class="footer-social">
+      <a href="https://www.instagram.com/__classic_saiful__?igsh=MXA1ZHhrczI1Z3B5ZA==" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+
+    <p class="footer-copy">© 2026 Saiful-dev | All Rights Reserved</p>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

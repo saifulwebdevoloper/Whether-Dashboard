@@ -1,0 +1,163 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Orbitron', sans-serif; }
+
+body {
+  transition: background 0.6s ease;
+  color: #fff;
+  background: #0d0d0d;
+}
+
+.weather-app {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 350px;
+  margin: 50px auto;
+  box-shadow: 0 0 20px #ff0055, 0 0 60px #ff00aa;
+}
+
+.weather-app h2 {
+  margin-bottom: 5px;
+  color: #ff0080;
+  text-shadow: 0 0 10px #ff0080, 0 0 20px #ff00aa;
+}
+
+input, button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  margin: 8px 0;
+  outline: none;
+  font-size: 14px;
+  background: rgba(255,255,255,0.05);
+  color: #fff;
+  box-shadow: 0 0 5px #ff0080 inset;
+}
+
+button {
+  cursor: pointer;
+  font-weight: bold;
+  color: #ff00aa;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #ff0080, 0 0 20px #ff00aa;
+}
+
+button:hover { transform: translateY(-3px); box-shadow: 0 0 20px #ff00ff, 0 0 40px #ff00ff; }
+
+.weather-box {
+  margin-top: 20px;
+}
+
+.weather-box p {
+  margin: 6px 0;
+  text-shadow: 0 0 5px #ff00aa;
+}
+
+#weatherIcon {
+  animation: float 2.5s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px #ff00aa);
+}
+
+@keyframes float { 0%{transform:translateY(0);}50%{transform:translateY(-6px);}100%{transform:translateY(0);} }
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.day {
+  background: rgba(255,255,255,0.05);
+  padding: 12px;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 13px;
+  box-shadow: 0 0 10px #ff0080, 0 0 20px #ff00aa;
+  transition: 0.3s;
+}
+
+.day:hover { transform: translateY(-4px); box-shadow: 0 0 20px #ff00ff, 0 0 40px #ff00ff; }
+
+.day img { width: 50px; filter: drop-shadow(0 0 5px #ff00aa); }
+
+#dateTime {
+  margin: 8px 0;
+  font-size: 14px;
+  opacity: 0.9;
+  text-shadow: 0 0 5px #ff00aa;
+}
+
+/* Neon backgrounds */
+.sunny { background: linear-gradient(135deg,#ff0080,#ff00aa); }
+.cloudy { background: linear-gradient(135deg,#6600ff,#3300ff); }
+.rainy { background: linear-gradient(135deg,#0033ff,#0000aa); }
+.snow { background: linear-gradient(135deg,#33ffff,#0099ff); }
+.night { background: linear-gradient(135deg,#0a001f,#1a0033); }
+.wave-footer {
+  position: relative;
+  width: 100%;
+  color: #fff;
+  background: #0d0d0d;
+  overflow: hidden;
+  padding-top: 40px;
+  text-align: center;
+  font-family: 'Orbitron', sans-serif;
+  box-shadow: 0 -5px 20px #ff00aa inset;
+}
+
+.wave-footer .wave {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  animation: waveAnim 6s infinite linear;
+  fill: #ff0080;
+}
+
+@keyframes waveAnim {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.wave-footer .wave-content {
+  position: relative;
+  z-index: 2;
+}
+
+.wave-footer .footer-title {
+  font-size: 24px;
+  color: #ff00aa;
+  text-shadow: 0 0 10px #ff0080, 0 0 20px #ff00aa;
+}
+
+.wave-footer .footer-desc {
+  font-size: 14px;
+  margin: 8px 0;
+  color: #fff;
+  text-shadow: 0 0 5px #ff00aa;
+}
+
+.wave-footer .footer-social a {
+  display: inline-block;
+  margin: 0 8px;
+  font-size: 22px;
+  color: #ff00aa;
+  text-shadow: 0 0 5px #ff0080, 0 0 10px #ff00aa;
+  transition: 0.3s;
+}
+
+.wave-footer .footer-social a:hover {
+  transform: scale(1.2);
+  text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+.wave-footer .footer-copy {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #fff;
+  opacity: 0.8;
+}
